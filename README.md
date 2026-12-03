@@ -4,7 +4,9 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 
 | Capítulo | Tema | Video | Código |
 |---|---|---|---|
-| 1 | Instalar Java, Maven e IntelliJ, y tu primera prueba | [Ver](https://www.youtube.com/@IAenVerde) | [capitulo-01](capitulo-01) |
+| 1 | Instalar Java, Maven e IntelliJ, y tu primera prueba | [Ver](https://youtu.be/GwJfm3-6l7o) | [capitulo-01](capitulo-01) |
+| 2 | Tu primer programa en Java | [Ver](https://youtu.be/w2fFuQtpXco) | [capitulo-02](capitulo-02) |
+| 3 | Variables y métodos | [Ver](https://youtu.be/E6z5z__CELw) | [capitulo-03](capitulo-03) |
 
 ## Qué necesitas
 
@@ -27,6 +29,10 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 Se abre Chrome, llena el formulario de práctica de Selenium y se cierra. Al final debe decir **BUILD SUCCESS**.
 
 También puedes abrir la carpeta `capitulo-01` en IntelliJ y darle al triángulo verde junto a la prueba.
+
+## Cómo correr los capítulos 2 y 3
+
+Abre la carpeta del capítulo en IntelliJ, entra al archivo de `src/main/java` y dale al triángulo verde junto a `main`.
 
 ## Archivos importantes
 
