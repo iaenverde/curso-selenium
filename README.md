@@ -10,6 +10,7 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 | 4 | Objetos e imports | [Ver](https://youtu.be/8IKJwgYCks0) | [capitulo-04](capitulo-04) |
 | 5 | Cómo está hecha una página (HTML) | [Ver](https://youtu.be/K1ZFF9fnGdA) | Sin código: [página de práctica](https://practica.iaenverde.com/formulario) |
 | 6 | Selenium abre Chrome solo | [Ver](https://youtu.be/mQii6V8xusI) | [capitulo-06](capitulo-06) |
+| 7 | Tu primera prueba automática: getTitle y if/else | [Ver](https://youtu.be/Jh2rSqwAEQ4) | [capitulo-07](capitulo-07) |
 
 ## Qué necesitas
 
@@ -33,7 +34,7 @@ Se abre Chrome, llena el formulario de práctica de Selenium y se cierra. Al fin
 
 También puedes abrir la carpeta `capitulo-01` en IntelliJ y darle al triángulo verde junto a la prueba.
 
-## Cómo correr los capítulos 2, 3, 4 y 6
+## Cómo correr los capítulos 2, 3, 4, 6 y 7
 
 Abre la carpeta del capítulo en IntelliJ, entra al archivo de `src/main/java` y dale al triángulo verde junto a `main`.
 
