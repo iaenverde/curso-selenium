@@ -12,6 +12,7 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 | 6 | Selenium abre Chrome solo | [Ver](https://youtu.be/mQii6V8xusI) | [capitulo-06](capitulo-06) |
 | 7 | Tu primera prueba automática: getTitle y if/else | [Ver](https://youtu.be/Jh2rSqwAEQ4) | [capitulo-07](capitulo-07) |
 | 8 | Encontrar elementos: id, name, xpath y css | [Ver](https://youtu.be/Vhk40iEsdRc) | [capitulo-08](capitulo-08) |
+| 9 | IA en Verde Locator: localizadores en un clic | [Ver](https://youtu.be/P1KMnFTZbTY) | [capitulo-09](capitulo-09) |
 
 ## Qué necesitas
 
