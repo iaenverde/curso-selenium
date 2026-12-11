@@ -13,6 +13,7 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 | 7 | Tu primera prueba automática: getTitle y if/else | [Ver](https://youtu.be/Jh2rSqwAEQ4) | [capitulo-07](capitulo-07) |
 | 8 | Encontrar elementos: id, name, xpath y css | [Ver](https://youtu.be/Vhk40iEsdRc) | [capitulo-08](capitulo-08) |
 | 9 | IA en Verde Locator: localizadores en un clic | [Ver](https://youtu.be/P1KMnFTZbTY) | [capitulo-09](capitulo-09) |
+| 10 | Llenar un formulario: sendKeys, click y getText | [Ver](https://youtu.be/ALO7lC8ZEnc) | [capitulo-10](capitulo-10) |
 
 ## Qué necesitas
 
