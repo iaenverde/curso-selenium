@@ -14,6 +14,7 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 | 8 | Encontrar elementos: id, name, xpath y css | [Ver](https://youtu.be/Vhk40iEsdRc) | [capitulo-08](capitulo-08) |
 | 9 | IA en Verde Locator: localizadores en un clic | [Ver](https://youtu.be/P1KMnFTZbTY) | [capitulo-09](capitulo-09) |
 | 10 | Llenar un formulario: sendKeys, click y getText | [Ver](https://youtu.be/ALO7lC8ZEnc) | [capitulo-10](capitulo-10) |
+| 11 | Esperas: implícita, explícita y prueba de login | [Ver](https://youtu.be/pF4g-P5-Lq4) | [capitulo-11](capitulo-11) |
 
 ## Qué necesitas
 
