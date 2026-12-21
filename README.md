@@ -16,6 +16,7 @@ Código del curso del canal [IA en Verde](https://www.youtube.com/@IAenVerde). C
 | 10 | Llenar un formulario: sendKeys, click y getText | [Ver](https://youtu.be/ALO7lC8ZEnc) | [capitulo-10](capitulo-10) |
 | 11 | Esperas: implícita, explícita y prueba de login | [Ver](https://youtu.be/pF4g-P5-Lq4) | [capitulo-11](capitulo-11) |
 | 12 | Errores: NoSuchElement, Timeout, ClickIntercepted y try/catch/finally | [Ver](https://youtu.be/ivk6vZsNwC0) | [capitulo-12](capitulo-12) |
+| 13 | TestNG: pruebas en verde o rojo con @Test y Assert | [Ver](https://youtu.be/O6nSpWom2VQ) | [capitulo-13](capitulo-13) |
 
 ## Qué necesitas
 
@@ -42,6 +43,10 @@ También puedes abrir la carpeta `capitulo-01` en IntelliJ y darle al triángulo
 ## Cómo correr los capítulos 2, 3, 4, 6, 7 y 8
 
 Abre la carpeta del capítulo en IntelliJ, entra al archivo de `src/main/java` y dale al triángulo verde junto a `main`.
+
+## Cómo correr el capítulo 13
+
+Abre la carpeta `capitulo-13` en IntelliJ, entra a `src/test/java/PruebasLogin.java` y dale al triángulo verde junto a la clase.
 
 ## Archivos importantes
 
